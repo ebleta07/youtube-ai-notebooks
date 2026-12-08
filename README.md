@@ -8,6 +8,7 @@ Companion runnable notebooks, Agent Skills, and MCP demos for hands-on local AI 
 | :--- | :--- | :--- | :--- |
 | **01** | [`01_agent_handoff/agent_handoff.ipynb`](01_agent_handoff/agent_handoff.ipynb) | [Watch EP01](https://youtu.be/A6MHfnlWmtE) | **3 Local AI Agents on Live NYC Data** — Weather, NYC Permitted Events, and Live NYC DOT Traffic specialist agents coordinated by an Orchestrator with typed `Handoff` contracts and grounding validation. |
 | **02** | [`01_agent_handoff/agent_handoff.ipynb`](01_agent_handoff/agent_handoff.ipynb) | [Watch EP02](https://youtu.be/5vzb5TNsZec) | **Inside an Agent Loop (No Frameworks)** — Tracing every `/api/chat` call, `Tool.spec()`, the 35-line `Agent.run()` loop, and the 4-word `BKN = Brooklyn Bridge` fix in Cells 2, 6, 7, and 8. |
+| **03** | [`03_agent_skills_mcp/`](03_agent_skills_mcp/) | [Watch EP03](https://youtu.be/-x4rZDcag6w) | **Agent Skills + MCP in Practice (Network Audit Helper)** — Combining an `agentskills.io` `SKILL.md` + deterministic Python auditor (`audit_configs.py`) with a scoped `@modelcontextprotocol/server-filesystem` server on a Cisco IOS lab. |
 
 ## Quick Start
 
@@ -19,6 +20,9 @@ Companion runnable notebooks, Agent Skills, and MCP demos for hands-on local AI 
    cd youtube-ai-notebooks
    ```
 3. Open [`01_agent_handoff/agent_handoff.ipynb`](01_agent_handoff/agent_handoff.ipynb) in JupyterLab or VS Code and run the cells from top to bottom.
+
+### Episode 03 (Agent Skills + Scoped MCP)
+See [`03_agent_skills_mcp/README.md`](03_agent_skills_mcp/README.md) to run `audit_configs.py` directly or test with Claude Code (`--strict-mcp-config --mcp-config .mcp.json`).
 
 ## Data Sources (Episodes 01–02 — All Anonymous / Free)
 - **Weather:** Open-Meteo API

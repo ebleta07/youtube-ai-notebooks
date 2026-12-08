@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "network-lab": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "./network_lab"
+      ]
+    }
+  }
+}
