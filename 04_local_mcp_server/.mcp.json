@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "network-audit": {
+      "command": "python3",
+      "args": [
+        "mcp_network_server.py",
+        "--lab-dir",
+        "./network_lab"
+      ]
+    }
+  }
+}
